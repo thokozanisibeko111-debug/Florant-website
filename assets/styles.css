@@ -604,6 +604,49 @@ p {
   font-weight: 800;
 }
 
+.quote-card {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: clamp(30px, 5vw, 54px);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background:
+    linear-gradient(135deg, rgba(244, 182, 63, 0.1), transparent 45%),
+    #fff;
+  box-shadow: 0 20px 50px rgba(22, 38, 30, 0.08);
+}
+
+.quote-mark {
+  display: block;
+  color: var(--gold);
+  font-size: 4rem;
+  line-height: 0.6;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.quote-author {
+  margin-top: 18px;
+}
+
+.trust-card {
+  text-align: left;
+}
+
+.trust-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin-bottom: 16px;
+  border-radius: 50%;
+  color: var(--green-dark);
+  background: #e6f1e9;
+  font-size: 1.15rem;
+  font-weight: 800;
+}
+
 .final-cta {
   width: min(1180px, calc(100% - 36px));
   margin: 0 auto 56px;
@@ -684,7 +727,7 @@ p {
 .pricing-grid,
 .resource-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
   padding-top: 18px;
 }
@@ -1246,4 +1289,68 @@ details {
     right: 14px;
     bottom: 14px;
   }
+}
+
+/* Blog articles */
+.article-body {
+  max-width: 760px;
+  padding-top: 8px;
+}
+
+.article-meta {
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.article-body h2 {
+  font-size: clamp(1.5rem, 2.6vw, 2.1rem);
+  line-height: 1.2;
+  margin: 40px 0 12px;
+}
+
+.article-body p,
+.article-body li {
+  color: #3c4a43;
+  font-size: 1.05rem;
+}
+
+.article-body ul,
+.article-body ol {
+  padding-left: 22px;
+  display: grid;
+  gap: 8px;
+  margin: 0 0 18px;
+}
+
+.article-body a {
+  color: var(--green-dark);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.article-cta {
+  margin-top: 44px;
+  padding: 26px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--soft);
+}
+
+.article-cta h2 {
+  margin: 0 0 8px;
+}
+
+.article-cta .button {
+  margin-top: 14px;
+}
+
+.resource-grid a.resource-link {
+  display: block;
+}
+
+.resource-grid a.resource-link:hover h2 {
+  color: var(--green-dark);
 }
